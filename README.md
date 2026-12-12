@@ -71,7 +71,7 @@ These findings come from the sample data in this repo:
 - **Use inputs, not hardcoded values.** The original had a fixed 150 threshold and fixed ranges. This rebuild moves the target and the midpoint date into input cells.
 - **Measure against the work available.** Rates (matches per hour, share of the queue matched) are fairer than raw counts when the queue swings.
 - **Version control and tests.** I'd keep the logic in SQL or Power Query under version control, with checks on row counts and totals.
-- **Pick the tool for the audience.** Excel was right for a team this size. With more users, or a need for row-level security, I'd move it to Power BI or Tableau.
+- **Pick the tool for the audience.** Excel was right for a team this size. With more users, or a need for row-level security, I'd move it to Power BI, Tableau, or another analytic tool.
 
 ## Files
 
