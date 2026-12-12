@@ -77,3 +77,7 @@ These findings come from the sample data in this repo:
 
 - `Matching_Dashboard_2021.xlsx`: the workbook. It's all formulas and standard charts, so it opens in desktop Excel, Excel for the web, or Google Sheets without needing a refresh.
 - `dashboard_preview.png`: a screenshot of the Dashboard tab.
+
+## About
+
+Built by **Amanda McClary** ([LinkedIn](https://www.linkedin.com/in/amanda-mcclary/) · [Tableau Public](https://public.tableau.com/app/profile/amanda.mcclary/vizzes)).
