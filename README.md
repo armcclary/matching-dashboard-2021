@@ -8,7 +8,7 @@
 
 ## The problem
 
-Our team matched and validated incoming records every day. Leads had no easy way to see who was matching how much, how long they were spending on it, or whether anyone was falling behind. The numbers lived in a production report that came out of the reporting system as a flat export.
+I was coaching a team of new hires who matched and validated incoming records every day. There was no easy way to see who was matching how much, how long they were spending on it, or who needed more support as they learned the work. The numbers lived in a production report that came out of the reporting system as a flat export.
 
 ## What I built in 2021
 
@@ -65,6 +65,7 @@ These findings come from the sample data in this repo:
 
 ## What I'd do differently today
 
+- **Account for tenure.** Everyone on the team was a new hire, so many of the gaps between people were really about how long each person had been there. I'd add a start date for each analyst and compare them to others at the same point in their first weeks, not to the whole team.
 - **Query the source directly** with Power Query, or a scheduled SQL view, instead of copy and paste.
 - **Model the data properly.** Team-level totals belong in their own table, not repeated on every analyst row where they can be double-counted.
 - **Use inputs, not hardcoded values.** The original had a fixed 150 threshold and fixed ranges. This rebuild moves the target and the midpoint date into input cells.
