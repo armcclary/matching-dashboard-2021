@@ -65,6 +65,24 @@ These findings come from the sample data in this repo:
 
 ## What I'd do differently today
 
+### Then vs. now
+
+The pipeline has the same shape either way. What changes is the manual copy-and-paste step and what the data model knows about each analyst.
+
+```mermaid
+flowchart TB
+  subgraph then["2021: manual refresh"]
+    direction LR
+    A1[SQL database] --> A2[Report export<br/>flat file] --> A3[Excel table<br/>copy and paste] --> A4[Pivot dashboard<br/>Refresh All]
+  end
+  subgraph now["Today: automated"]
+    direction LR
+    B1[SQL database] --> B2[SQL view<br/>runs nightly] --> B3[Data model<br/>adds tenure] --> B4[BI dashboard<br/>Power BI or Tableau]
+  end
+  then ~~~ now
+```
+
+
 - **Account for tenure.** Everyone on the team was a new hire, so many of the gaps between people were really about how long each person had been there. I'd add a start date for each analyst and compare them to others at the same point in their first weeks, not to the whole team.
 - **Query the source directly** with Power Query, or a scheduled SQL view, instead of copy and paste.
 - **Model the data properly.** Team-level totals belong in their own table, not repeated on every analyst row where they can be double-counted.
