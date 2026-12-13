@@ -98,4 +98,4 @@ flowchart TB
 
 ## About
 
-Built by **Amanda McClary** ([LinkedIn](https://www.linkedin.com/in/amanda-mcclary/) · [Tableau Public](https://public.tableau.com/app/profile/amanda.mcclary/vizzes)).
+Built by **Amanda McClary** ([LinkedIn](https://www.linkedin.com/in/amanda-mcclary/) · [GitHub](https://github.com/armcclary) · [Tableau Public](https://public.tableau.com/app/profile/amanda.mcclary/vizzes)).
