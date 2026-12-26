@@ -95,6 +95,7 @@ flowchart TB
 
 - [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for a nonprofit's baby carrier lending library.
 - [Meetup Operations Tracker](https://github.com/armcclary/meetup-operations-tracker): how that nonprofit's meetups and biggest yearly event ran, from sign-in and staffing to fundraising.
+- [Marketing Dashboard](https://github.com/armcclary/marketing-dashboard-2021): connecting web, email, and booking data with fuzzy matching, recreated with sample data.
 
 ## Files
 
