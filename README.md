@@ -91,6 +91,11 @@ flowchart TB
 - **Version control and tests.** I'd keep the logic in SQL or Power Query under version control, with checks on row counts and totals.
 - **Pick the tool for the audience.** Excel was right for a team this size. With more users, or a need for row-level security, I'd move it to Power BI, Tableau, or another analytic tool.
 
+## More of my work
+
+- [Lending Library Tracker](https://github.com/armcclary/lending-library-tracker): the checkout system and analysis for a nonprofit's baby carrier lending library.
+- [Meetup Operations Tracker](https://github.com/armcclary/meetup-operations-tracker): how that nonprofit's meetups and biggest yearly event ran, from sign-in and staffing to fundraising.
+
 ## Files
 
 - `Matching_Dashboard_2021.xlsx`: the workbook. It's all formulas and standard charts, so it opens in desktop Excel, Excel for the web, or Google Sheets without needing a refresh.
